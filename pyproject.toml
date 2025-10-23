@@ -1,0 +1,15 @@
+[project]
+name = "deepracer-analysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "deepracer-utils>=1.0.11",
+    "matplotlib>=3.10.7",
+    "opencv-python>=4.12.0.88",
+    "pandas>=2.3.3",
+    "tensorflow>=2.20.0",
+    "tqdm>=4.67.1",
+    "tsm>=8.0.3",
+]
